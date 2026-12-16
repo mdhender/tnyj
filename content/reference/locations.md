@@ -23,9 +23,25 @@ A location with a parent uses its parent's coordinates.
 Characters move between locations through exits.
 See the [movement reference]({{< relref "/reference/movement" >}}) for move orders.
 
+## Exit records
+
+The game master maintains a list of all locations and, for each location, a list of its exits.
+An exit is defined by `(fromLocation, movementMode, target, toLocation)`.
+
+| Field | Meaning |
+| --- | --- |
+| `fromLocation` | The source location. |
+| `movementMode` | The movement mode used to traverse the exit. |
+| `target` | The identifier used to select the exit. |
+| `toLocation` | The destination location. |
+
+A target can be a direction such as north or north-east, the name of a city, inn, or castle, or the name of a portal to another dimension.
+These examples are not exhaustive.
+
 ## Open rules
 
 {{< callout type="warning" >}}
 The circumstances in which a root location is not bound to a hex, and its coordinates in those circumstances, are not yet specified.
-Exit directionality, exit availability, and the relationship between exits and the location hierarchy are not yet specified.
+Whether an exit has a corresponding return exit, exit availability, and the relationship between exits and the location hierarchy are not yet specified.
+Uniqueness requirements for exit targets within a source location and movement mode, and the handling of ambiguous targets, are not yet specified.
 {{< /callout >}}

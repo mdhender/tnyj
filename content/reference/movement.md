@@ -14,10 +14,10 @@ A move order includes:
 | Component | Meaning |
 | --- | --- |
 | Executor | The executor to move. |
-| Target | The exit to use. |
+| Target | The target identifying the exit to use. |
 | Mode | The movement mode. |
 
-You can specify the target exit by a direction or a unique identifier.
+See [exit records]({{< relref "/reference/locations#exit-records" >}}) for exit fields and target examples.
 
 ## Feasibility and duration
 
@@ -35,7 +35,7 @@ These examples describe order intent, not exact order syntax.
 ## Open rules
 
 {{< callout type="warning" >}}
-The direction vocabulary, the format and scope of unique identifiers, and how an exit into a named location is identified are not yet specified.
+The complete direction vocabulary and the format and scope of unique identifiers are not yet specified.
 {{< /callout >}}
 
 {{< callout type="warning" >}}

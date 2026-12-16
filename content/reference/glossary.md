@@ -22,6 +22,7 @@ weight: 30
 | Party | A group of actors, also called a stack. |
 | Root location | A location with no parent. |
 | Stack | An alternative name for a party. |
+| Target | The direction, name, or unique identifier used to select an exit in a move order. |
 | Terrain | The underlying physical form of the landscape. |
 | Turn | A fixed-duration interval of game time. |
 | World | The game's spatial domain, consisting of hexes. |
