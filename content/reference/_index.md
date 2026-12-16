@@ -5,5 +5,5 @@ weight: 30
 
 Use this manual for the authoritative rules you implement for T'Nyj.
 The [world reference]({{< relref "/reference/world" >}}) specifies the world's geometry and coordinates.
-The glossary defines the terms used in these rules.
+The [glossary]({{< relref "/reference/glossary" >}}) defines the terms used in these rules, including entities, executors, and actors.
 
