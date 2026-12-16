@@ -28,7 +28,7 @@ Some might be able to sail a ship across it.
 
 ## Example order intent
 
-Given an exit from a location at `(0,0)` to a location at `(0,-1)`, you can order a character to walk through that exit.
+Given an exit from a location in `(0,0)` to a location in `(0,-1)`, you can order a character to walk through that exit.
 This describes the intent of an order, not order syntax or a resolved result.
 
 You can target an exit by direction to move north-east, or target an exit to enter a castle.
