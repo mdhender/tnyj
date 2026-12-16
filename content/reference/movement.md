@@ -3,7 +3,7 @@ title: Movement
 weight: 40
 ---
 
-You can order a character to move between [hexes]({{< relref "/reference/hexes" >}}), specifying a movement mode.
+You can order a character to move between [locations through exits]({{< relref "/reference/locations" >}}), specifying a movement mode.
 The initial movement modes are walk, ride, sail, and fly.
 Riding a horse is an example of ride.
 
@@ -14,25 +14,23 @@ A move order includes:
 | Component | Meaning |
 | --- | --- |
 | Executor | The executor to move. |
-| Target | The destination hex. |
+| Target | The exit to use. |
 | Mode | The movement mode. |
 
 ## Feasibility and duration
 
-The rules determine whether the executor can move to the target using the specified mode and how long the order takes to complete.
+The rules determine whether the executor can traverse the target exit using the specified mode and how long the order takes to complete.
 Most executors cannot walk across a lake.
 
 ## Example order intent
 
-You can order a character to walk from `(0,0)` to `(0,-1)`.
+Given an exit from a location at `(0,0)` to a location at `(0,-1)`, you can order a character to walk through that exit.
 This describes the intent of an order, not order syntax or a resolved result.
 
 ## Open rules
 
 {{< callout type="warning" >}}
-The move order target is currently defined as a hex.
-Characters also move between [locations through exits]({{< relref "/reference/locations" >}}).
-How a move order identifies a destination location, and how a hex target maps to a location, are not yet specified.
+How an exit is identified in an order is not yet specified.
 {{< /callout >}}
 
 {{< callout type="warning" >}}
