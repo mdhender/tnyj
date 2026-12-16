@@ -17,6 +17,8 @@ A move order includes:
 | Target | The exit to use. |
 | Mode | The movement mode. |
 
+You can specify the target exit by a direction or a unique identifier.
+
 ## Feasibility and duration
 
 The rules determine whether the executor can traverse the target exit using the specified mode and how long the order takes to complete.
@@ -27,10 +29,13 @@ Most executors cannot walk across a lake.
 Given an exit from a location at `(0,0)` to a location at `(0,-1)`, you can order a character to walk through that exit.
 This describes the intent of an order, not order syntax or a resolved result.
 
+You can target an exit by direction to move north-east, or target an exit to enter a castle.
+These examples describe order intent, not exact order syntax.
+
 ## Open rules
 
 {{< callout type="warning" >}}
-How an exit is identified in an order is not yet specified.
+The direction vocabulary, the format and scope of unique identifiers, and how an exit into a named location is identified are not yet specified.
 {{< /callout >}}
 
 {{< callout type="warning" >}}
