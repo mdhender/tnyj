@@ -21,7 +21,8 @@ See [exit records]({{< relref "/reference/locations#exit-records" >}}) for exit 
 
 ## Feasibility and duration
 
-The rules determine whether the executor can traverse the target exit using the specified mode and how long the order takes to complete.
+The rules determine whether the executor can traverse the target exit using the specified mode.
+The exit's [transit time]({{< relref "/reference/locations#exit-records" >}}) specifies how much game time the move takes to complete.
 Most executors cannot walk across a lake.
 
 ## Example order intent
@@ -45,7 +46,7 @@ Travel in a caravan has been identified as a possible means of travel, but its r
 {{< /callout >}}
 
 {{< callout type="warning" >}}
-Movement duration calculations are not yet specified.
+Transit time assignment and calculation remain open in the [locations and exits reference]({{< relref "/reference/locations#open-rules" >}}).
 See the [time reference]({{< relref "/reference/time" >}}) for game time and its open rules.
 {{< /callout >}}
 
