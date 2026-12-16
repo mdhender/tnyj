@@ -11,13 +11,16 @@ weight: 30
 | Character | An actor you can order to move. |
 | Entity | A thing in the game. |
 | Executor | An entity that changes the state of the world. |
+| Exit | A connection that allows a character to move from one location to another. |
 | Flat-top | A hex orientation with horizontal top and bottom edges. |
 | Land cover | The current surface conditions of a hex, reflecting natural processes and civilization. |
 | Land use | What people are doing with the land (provisional term). |
 | Hex | A hexagonal world cell. |
+| Location | A place in the game, distinct from a hex. |
 | Map | A representation of the world. |
 | Movement mode | The means of travel specified by a movement order. |
 | Party | A group of actors, also called a stack. |
+| Root location | A location with no parent. |
 | Stack | An alternative name for a party. |
 | Terrain | The underlying physical form of the landscape. |
 | Turn | A fixed-duration interval of game time. |
