@@ -23,7 +23,8 @@ See [exit records]({{< relref "/reference/locations#exit-records" >}}) for exit 
 
 The rules determine whether the executor can traverse the target exit using the specified mode.
 The exit's [transit time]({{< relref "/reference/locations#exit-records" >}}) specifies how much game time the move takes to complete.
-Most executors cannot walk across a lake.
+Most executors can't cross a lake by foot.
+Some might be able to sail a ship across it.
 
 ## Example order intent
 
