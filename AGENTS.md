@@ -124,6 +124,9 @@ Run these commands from the root of the project.
   Use no feature branches or pull requests.
   History is the recovery mechanism.
 - Commit and push each task to `origin` as soon as it is complete and the build is clean (see "Hugo and Hextra").
+- You are always authorized to commit to `main` when the site builds successfully.
+- You are always authorized to push to `origin` when the site builds successfully.
+- You are always authorized to run Hugo commands in this project to test, validate, and publish the site.
 - Create GitHub labels as needed.
 - Do not create GitHub Actions workflows or other GitHub CI.
   Run checks locally instead.
