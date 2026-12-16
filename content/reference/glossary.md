@@ -20,5 +20,6 @@ weight: 30
 | Party | A group of actors, also called a stack. |
 | Stack | An alternative name for a party. |
 | Terrain | The underlying physical form of the landscape. |
+| Turn | A fixed-duration interval of game time. |
 | World | The game's spatial domain, consisting of hexes. |
 

@@ -36,7 +36,8 @@ Travel in a caravan has been identified as a possible means of travel, but its r
 {{< /callout >}}
 
 {{< callout type="warning" >}}
-Game time units and advancement, the relationship between game time and turns, and movement duration calculations are not yet specified.
+Movement duration calculations are not yet specified.
+See the [time reference]({{< relref "/reference/time" >}}) for game time and its open rules.
 {{< /callout >}}
 
 See the [glossary]({{< relref "/reference/glossary" >}}) for terminology.
