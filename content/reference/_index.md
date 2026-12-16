@@ -1,0 +1,9 @@
+---
+title: Reference manual
+weight: 30
+---
+
+Use this manual for the authoritative rules you implement for T'Nyj.
+The map reference specifies the world's geometry and coordinates.
+The glossary defines the terms used in these rules.
+
