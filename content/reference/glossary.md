@@ -6,11 +6,12 @@ weight: 30
 | Term | Definition |
 | --- | --- |
 | Axial coordinates | A pair of coordinates, written `(q,r)`, identifying a hex. |
-| Biome | See [physical attributes]({{< relref "/reference/hexes#physical-attributes" >}}). |
+| Biome | The broad ecological region representing the natural ecosystem that would tend to develop without human intervention under prevailing climate and environmental conditions. |
 | Flat-top | A hex orientation with horizontal top and bottom edges. |
-| Ground cover | See [physical attributes]({{< relref "/reference/hexes#physical-attributes" >}}). |
+| Land cover | The current surface conditions of a hex, reflecting natural processes and civilization. |
+| Land use | What people are doing with the land (provisional term). |
 | Hex | A hexagonal world cell. |
 | Map | A representation of the world. |
-| Terrain | See [physical attributes]({{< relref "/reference/hexes#physical-attributes" >}}). |
+| Terrain | The underlying physical form of the landscape. |
 | World | The game's spatial domain, consisting of hexes. |
 
