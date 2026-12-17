@@ -25,6 +25,7 @@ If an order cannot begin, report the reason, discard the order without consuming
 ### Stop order
 
 The special `stop` order abandons an unfinished order and clears the existing order queue if and only if it is the first order submitted for that character for the turn.
+A `stop` order submitted in any later position is ignored.
 Process a leading `stop` before the character resumes an unfinished order or begins a queued order:
 
 | Sequence | Effect |
@@ -37,6 +38,5 @@ Process a leading `stop` before the character resumes an unfinished order or beg
 ## Open rules
 
 {{< callout type="warning" >}}
-The handling of a `stop` order submitted after the first position, beyond its lack of cancellation effect, is not yet specified.
 Whether a leading `stop` consumes any ticks and how abandoning an order affects changes already made to the world are not yet specified.
 {{< /callout >}}
