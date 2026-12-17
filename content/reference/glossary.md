@@ -19,6 +19,7 @@ weight: 30
 | Location | A place in the game, distinct from a hex. |
 | Map | A representation of the world. |
 | Movement mode | The means of travel specified by a movement order. |
+| Order queue | The ordered sequence of orders waiting for a character to begin. |
 | Party | A group of actors, also called a stack. |
 | Root location | A location with no parent. |
 | Stack | An alternative name for a party. |
