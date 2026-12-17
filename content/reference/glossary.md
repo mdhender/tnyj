@@ -24,6 +24,7 @@ weight: 30
 | Stack | An alternative name for a party. |
 | Target | The direction, name, or unique identifier used to select an exit in a move order. |
 | Terrain | The underlying physical form of the landscape. |
+| Tick | The smallest unit of game time used to measure order durations. |
 | Transit time | The amount of game time needed to complete movement through an exit from its source location to its destination location. |
 | Turn | A fixed-duration interval of game time. |
 | World | The game's spatial domain, consisting of hexes. |
